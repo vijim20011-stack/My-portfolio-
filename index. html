@@ -1,1 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Viji Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+<header>
+    <h1>Hi, I'm Viji</h1>
+    <p>CSE Student | Future Software Developer</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am Viji, a Computer Science Engineering student.
+        I am interested in learning programming,
+        web development and new technologies.
+        I enjoy creating innovative projects.
+    </p>
+</section>
+
+<section>
+    <h2>My Project</h2>
+    <div class="project">
+        <h3>Smart Iron Card</h3>
+        <p>
+            Smart Iron Card is my project.
+            It is designed to provide a smart
+            and useful solution using technology.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>Thank you for visiting my portfolio!</p>
+</footer>
+
+</body>
+</html>
